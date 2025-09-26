@@ -55,7 +55,7 @@ El sistema está diseñado con una arquitectura limpia, asegurando escalabilidad
 
 *Pantalla para crear cuenta*
 
-<img width="1901" height="896" alt="image" src="https://github.com/user-attachments/assets/2536c39a-bbe0-4654-808b-91eb80b9c4a1" />
+<img width="1532" height="892" alt="image" src="https://github.com/user-attachments/assets/5cef5384-c5c8-4771-b8b3-6380eadc7679" />
 
 *Pantalla de inicio*
 
