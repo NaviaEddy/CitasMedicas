@@ -71,4 +71,4 @@ El sistema está diseñado con una arquitectura limpia, asegurando escalabilidad
 ---
 
 > [!IMPORTANT]  
-> Por motivos de confidencialidad, no es posible compartir el código fuente ni el funcionamiento del sistema debido a la protección de los datos de los usuarios, pero se puede discutir sobre el proceso de desarrollo y las decisiones técnicas tomadas.
+> Por motivos de confidencialidad, no es posible compartir el código fuente, pero estoy dispuesto a discutir sobre el proceso de desarrollo y las decisiones técnicas tomadas.
